@@ -14,7 +14,6 @@ public class UpdateUserRequestDto
     [StringLength(254)]
     public string Email { get; set; } = string.Empty;
 
-    [Required]
     [EnumDataType(typeof(UserRole))]
-    public UserRole Role { get; set; }
+    public required UserRole Role { get; set; }
 }
